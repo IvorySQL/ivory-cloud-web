@@ -1,7 +1,9 @@
 # Installation
+
 ## Prerequisites
+
 - Node 18
-- IvorySQL 5.6
+- IvorySQL 6.0
 - Kubernetes 1.23 (Must have default storage class)
 
 ## Installation instructions
@@ -15,10 +17,10 @@ YOUR_GITHUB_UN="<your GitHub username>"
 git clone "git@github.com:${YOUR_GITHUB_UN}/ivory-cloud-web.git"
 ```
 
-
 ## Deployment
 
 ### Compile and build
+
 Enter the project root directory:
 
 ```
@@ -30,13 +32,15 @@ Install dependencies:
 ```
 npm install
 ```
+
 Build
-``` 
+
+```
 npm run build:prod
 ```
 
 After the packaging is completed, you can find the `dist` directory in the root directory of the project. Place the `dist` directory into the `/opt/cloud/web` directory of the server. `/opt/cloud/web` can be customized.
-  
+
 ### Deploy frontend projects via nginx
 
 First, please ensure that nginx is installed on the server. Edit the nginx configuration file `nginx.conf` , modify the listening port and the website root directory, and you can refer to the following configuration:
